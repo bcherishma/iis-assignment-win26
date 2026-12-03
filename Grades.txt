@@ -3,3 +3,8 @@ Assignment 1: 2.3/3.5
 - The notebook that contains all the answers was only committed for the first time one week ago, which makes your answers unacceptable (-1 pt).
 - The contact depth is not a controllable parameter. Its physics should be simulated in the SDT as prediction (-0.1 pt).
 - The battery drain predictive model should go into the SDT not warrant gate (-0.1 pt).
+
+
+Assignment 2: 2.9/3 Excellent!
+
+- No explicit triggered step stated in part 1.
