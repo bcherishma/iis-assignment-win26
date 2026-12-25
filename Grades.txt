@@ -8,3 +8,9 @@ Assignment 1: 2.3/3.5
 Assignment 2: 2.9/3 Excellent!
 
 - No explicit triggered step stated in part 1.
+
+Assignment 3: 2.85/3 
+
+- E5 proof is not satisfactory, not formal enough.
+- E4, hasPart Vs hasComponent
+- Warnings: SDT Vs Logic is only of practical matter. Logic can support subsymbolic computation.
